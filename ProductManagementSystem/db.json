@@ -1,0 +1,55 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": "8d27",
+      "name": "",
+      "email": "demo@example.com",
+      "password": "demo123",
+      "role": "user"
+    },
+    {
+      "id": "e32f",
+      "name": "",
+      "email": "demo@example.com",
+      "password": "demo123",
+      "role": "user"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Smartphone",
+      "description": "Latest model",
+      "price": 699,
+      "image": "images/product1.png"
+    },
+    {
+      "id": "2",
+      "name": "Laptop",
+      "description": "High performance",
+      "price": 999,
+      "image": "images/product2.png"
+    },
+    {
+      "id": "3",
+      "name": "HeadPhones",
+      "description": "Best noise cancellation",
+      "price": 299,
+      "image": "images/product3.png"
+    },
+    {
+      "id": "4",
+      "name": "Speaker",
+      "description": "Best Bass",
+      "price": 399,
+      "image": "images/product4.png"
+    }
+  ]
+}
